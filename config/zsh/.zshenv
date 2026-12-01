@@ -11,7 +11,7 @@ export PATH="/opt/homebrew/opt/rustup/bin:$PATH"
 
 # Set Directories
 [[ -d "$XDG_STATE_HOME/python" ]] || mkdir -p "$XDG_STATE_HOME/python"
-export PYTHON_HISTORY="$XDG_STATE_HOME/python/python_history"
+export PYTHON_HISTORY="$XDG_STATE_HOME/python/history"
 export WGETRC="$XDG_CONFIG_HOME/wgetrc"
 export NPM_CONFIG_USERCONFIG="$XDG_CONFIG_HOME/npm/npmrc"
 export CARGO_HOME="$XDG_DATA_HOME/cargo"
